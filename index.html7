@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическая работа Flexbox</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f3f5;
+            color: #333;
+        }
+
+        /* ЗАДАНИЕ 1: Шапка сайта */
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 20px 40px;
+            background: #343a40;
+            color: white;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .header-menu {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .header-menu a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .header-menu a:hover {
+            color: #ffc107;
+        }
+
+        /* ЗАДАНИЕ 2: Ряд карточек */
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .card {
+            flex: 1 1 240px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h2 {
+            margin-bottom: 15px;
+            color: #007bff;
+        }
+
+        .card p {
+            line-height: 1.5;
+        }
+
+        /* ЗАДАНИЕ 3: Центрирование по двум осям */
+
+        .center-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 400px;
+            background: #dce8f5;
+            margin: 20px 40px;
+            border-radius: 10px;
+        }
+
+        .center-box {
+            background: #007bff;
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 22px;
+        }
+
+        footer {
+            background: #343a40;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Адаптация для телефона */
+
+        @media (max-width: 600px) {
+            .header {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .header-menu {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .cards {
+                padding: 20px;
+            }
+
+            .center-section {
+                margin: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ЗАДАНИЕ 1 -->
+    <header class="header">
+        <div class="logo">MY WEBSITE</div>
+
+        <nav>
+            <ul class="header-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ЗАДАНИЕ 2 -->
+        <section class="cards" id="services">
+
+            <div class="card">
+                <h2>Карточка 1</h2>
+                <p>Изучаем современные технологии HTML и CSS.</p>
+            </div>
+
+            <div class="card">
+                <h2>Карточка 2</h2>
+                <p>Используем Flexbox для создания адаптивных сайтов.</p>
+            </div>
+
+            <div class="card">
+                <h2>Карточка 3</h2>
+                <p>Создаём удобные и красивые интерфейсы.</p>
+            </div>
+
+            <div class="card">
+                <h2>Карточка 4</h2>
+                <p>Изучаем расположение элементов на странице.</p>
+            </div>
+
+        </section>
+
+        <!-- ЗАДАНИЕ 3 -->
+        <section class="center-section">
+            <div class="center-box">
+                Идеальное центрирование Flexbox!
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Практическая работа по Flexbox | 2026</p>
+    </footer>
+
+</body>
+</html>
